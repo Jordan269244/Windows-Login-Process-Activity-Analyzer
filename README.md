@@ -75,6 +75,32 @@ The following screenshots document the investigation process and demonstrate the
 - Process-creation event showing command-line arguments.
 - PowerShell audit policy configuration and verification.
 
+## Limitations
+
+- The investigation was performed on a personal Windows 10 computer in a controlled environment.
+- Findings were limited to events available in the existing Security Event Logs.
+- No failed logon events were found, but this does not establish that failed attempts never occurred.
+- Process-creation auditing was initially disabled, so historical process activity was not available through Event ID 4688.
+- Enabling auditing only captures events going forward; it does not reconstruct past activity.
+
+## Lessons Learned
+
+- How to navigate and investigate Windows Security Event Logs.
+- How to interpret common Windows authentication and process-creation event IDs.
+- How to configure Windows auditing using PowerShell.
+- How to enable command-line logging through the Windows Registry.
+- How to correlate events using account names and Logon IDs.
+- Why audit configuration and log retention matter in digital forensics.
+
+## Skills Demonstrated
+
+- Windows Event Log Analysis
+- Digital Forensics Fundamentals
+- PowerShell
+- Windows Security Auditing
+- Process Execution Analysis
+- Event Correlation
+- Technical Documentation
 
 ### Key Takeaway
 
